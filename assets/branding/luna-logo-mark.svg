@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <linearGradient id="lunaGrad" x1="16" y1="12" x2="112" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9A69FF"/>
+      <stop offset="100%" stop-color="#7545E8"/>
+    </linearGradient>
+    <linearGradient id="lunaGlow" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9A69FF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#7545E8" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="#11101A" stroke="url(#lunaGrad)" stroke-width="2.5"/>
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="url(#lunaGlow)"/>
+  <!-- Crescent Moon -->
+  <path d="M78 28C57.565 28 41 44.565 41 65C41 85.435 57.565 102 78 102C84.8 102 91.17 100.16 96.65 96.95C89.95 101.42 81.91 104 73.25 104C49.916 104 31 85.084 31 61.75C31 38.416 49.916 19.5 73.25 19.5C80.82 19.5 87.92 21.49 94.06 24.98C89.18 26.92 83.74 28 78 28Z" fill="url(#lunaGrad)"/>
+  <!-- Precision Cube/Diamond Spark -->
+  <path d="M84 44L93 53L84 62L75 53L84 44Z" fill="#F6F4FC"/>
+  <path d="M97 34L101 38L97 42L93 38L97 34Z" fill="#9A69FF"/>
+</svg>

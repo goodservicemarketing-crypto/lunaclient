@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "lunaclient",
+  "version": "${version}",
+  "name": "LunaClient HUD",
+  "description": "Custom in-game HUD modules, drag-and-drop editor, and minimal dark main menu for LunaClient.",
+  "authors": ["LunaClient"],
+  "license": "MIT",
+  "icon": "assets/lunaclient/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.lunaclient.hud.LunaClientMod"]
+  },
+  "mixins": ["lunaclient.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

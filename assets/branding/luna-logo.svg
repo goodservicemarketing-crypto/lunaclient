@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 96" width="420" height="96" fill="none">
+  <defs>
+    <linearGradient id="lunaTextGrad" x1="0" y1="0" x2="96" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9A69FF"/>
+      <stop offset="100%" stop-color="#7545E8"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="80" height="80" rx="20" fill="#11101A" stroke="url(#lunaTextGrad)" stroke-width="2.5"/>
+  <path d="M56 22C42.193 22 31 33.193 31 47C31 60.807 42.193 72 56 72C60.6 72 64.91 70.75 68.62 68.58C64.08 71.6 58.65 73.35 52.8 73.35C37.03 73.35 24.25 60.57 24.25 44.8C24.25 29.03 37.03 16.25 52.8 16.25C57.92 16.25 62.72 17.6 66.87 19.96C63.57 21.27 59.89 22 56 22Z" fill="url(#lunaTextGrad)"/>
+  <path d="M60 33L66 39L60 45L54 39L60 33Z" fill="#F6F4FC"/>
+  <path d="M69 26L72 29L69 32L66 29L69 26Z" fill="#9A69FF"/>
+  <text x="108" y="54" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.8" fill="#F6F4FC">Luna<tspan fill="#9A69FF">Client</tspan></text>
+  <text x="110" y="74" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="13" font-weight="500" letter-spacing="1.6" fill="#9994A8">BEYOND THE FRAME LIMIT.</text>
+</svg>

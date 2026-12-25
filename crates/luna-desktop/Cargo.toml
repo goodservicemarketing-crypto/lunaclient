@@ -1,0 +1,20 @@
+[package]
+name = "luna-desktop"
+version = "0.1.0"
+edition = "2021"
+description = "Native standalone desktop launcher for LunaClient (zero HTML/JS/WebView)"
+license = "MIT"
+
+[[bin]]
+name = "lunaclient"
+path = "src/main.rs"
+
+[dependencies]
+eframe = { version = "0.31", default-features = true }
+egui = "0.31"
+luna-core = { path = "../luna-core" }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1.43", features = ["rt-multi-thread", "fs", "io-util"] }
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls", "blocking"] }
+chrono = { version = "0.4", features = ["serde"] }

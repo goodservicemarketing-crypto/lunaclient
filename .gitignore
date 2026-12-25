@@ -1,0 +1,19 @@
+# Rust build artifacts
+target/
+lunaclient.exe
+lunaclient-windows.zip
+
+# Node / Backend
+node_modules/
+dist/
+.env
+
+# Gradle / Java mod build artifacts
+.gradle/
+build/
+mods/lunaclient-hud/.gradle/
+mods/lunaclient-hud/build/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
